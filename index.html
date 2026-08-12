@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finho Tech Portfolio</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <!-- Google Fonts for futuristic fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Rajdhani:wght@300;500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- link to CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Animated background elements -->
+    <div class="bg-grid"></div>
+    <div class="particles"></div>
+
+    <!-- Main container -->
+    <div class="container-fluid futuristic-container">
+
+        <header class="futuristic-header">
+            <div class="row align-items-center">
+                <!-- Logo (Left) -->
+                <div class="col-md-4">
+                    <img src="images/logo.jpg" alt="Finho Tech Logo" class="logo img-fluid">
+                </div>
+
+                <!-- Navigation (Center) -->
+                <div class="col-md-4">
+                    <nav class="navbar navbar-expand-lg d-flex justify-content-center align-items-center w-100">
+                        <button class="navbar-toggler ms-auto" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#navbarNav">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                        <div class="collapse navbar-collapse" id="navbarNav">
+                            <ul class="navbar-nav futuristic-nav">
+                                <li class="nav-item"><a href="#about" class="nav-link glow-on-hover">About</a></li>
+                                <li class="nav-item"><a href="#skills" class="nav-link glow-on-hover">Skills</a></li>
+                                <li class="nav-item"><a href="#projects" class="nav-link glow-on-hover">Projects</a>
+                                </li>
+                                <li class="nav-item"><a href="#contact" class="nav-link glow-on-hover">Contact</a></li>
+                            </ul>
+                        </div>
+                    </nav>
+                </div>
+
+
+            </div>
+        </header>
+    </div>
+    </header>
+
+    <!-- Banner Section -->
+    <section class="banner-section">
+        <div class="row align-items-center">
+            <!-- Left: Text Content -->
+            <div class="col-lg-6 col-12 banner-content text-center text-lg-start">
+                <h1 class="futuristic-title">INNOVATING THE <span class="text-gradient">FUTURE</span></h1>
+                <p class="futuristic-subtitle">Welcome to my digital realm where technology meets creativity.</p>
+                <div class="banner-buttons">
+                    <button class="futuristic-btn primary-btn">Explore Projects</button>
+                    <button id="cmdPromptBtn" class="futuristic-btn secondary-btn">
+                        <i class="fas fa-terminal"></i> Chat
+                    </button>
+                </div>
+            </div>
+
+            <!-- Right: Hexagon -->
+            <div class="col-lg-6 col-12 banner-image text-center mt-4 mt-lg-0">
+                <div class="hexagon-container">
+                    <div class="hexagon">
+                        <div class="hexagon-inner">
+                            <img src="images/logo.jpg" alt="Finho Tech" class="hex-logo">
+                        </div>
+                    </div>
+                    <div class="hexagon-border"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section futuristic-section">
+        <h2 class="section-title"><span class="section-number">01</span> FOUNDER'S VISION</h2>
+        <div class="row">
+            <div class="col-lg-6">
+                <div class="about-card futuristic-card">
+                    <h3 class="card-title">MYLES LAEL CHIGUTIRO</h3>
+                    <p class="founder-tag">Founder & CEO of Finho Tech</p>
+
+                    <p>As the architect of Finho Tech, I've built more than a company - I've engineered a launchpad for
+                        technological revolution. My journey began with a singular vision: to bridge today's business
+                        challenges with tomorrow's exponential technologies.</p>
+
+                    <p>With 2+ years at the bleeding edge of innovation, I've cultivated a rare fusion of technical
+                        mastery and strategic foresight. My expertise spans from architecting enterprise-grade AI
+                        systems to deploying blockchain infrastructures that redefine trust in digital ecosystems.</p>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="about-card futuristic-card">
+                    <h3 class="card-title">STRATEGIC PIONEERING</h3>
+                    <p>At Finho Tech, we don't just adapt to the future - we design it. Our work is anchored in three
+                        core principles:</p>
+
+                    <ul class="futuristic-list">
+                        <li><strong>Exponential Alignment:</strong> Building solutions that scale with Moore's Law, not
+                            against it</li>
+                        <li><strong>Architectural Sovereignty:</strong> Creating systems that own their future evolution
+                        </li>
+                        <li><strong>Value Orchestration:</strong> Transforming technology stacks into competitive moats
+                        </li>
+                    </ul>
+
+                    <p>This mindset has propelled our solutions into Fortune 500 boardrooms and Silicon Valley
+                        incubators alike, proving that visionary engineering creates measurable business outcomes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section futuristic-section">
+        <h2 class="section-title"><span class="section-number">02</span> TECHNICAL SKILLS</h2>
+        <div class="row">
+            <!-- Skill Category Cards -->
+            <div class="col-md-6 col-lg-3 mb-4">
+                <div class="skill-card futuristic-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Software Development</h3>
+                    <ul class="skill-list">
+                        <li>Python, JavaScript, Java</li>
+                        <li>React, Node.js, Django</li>
+                        <li>Algorithms & Data Structures</li>
+                        <li>Microservices Architecture</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3 mb-4">
+                <div class="skill-card futuristic-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>AI & ML</h3>
+                    <ul class="skill-list">
+                        <li>Neural Networks</li>
+                        <li>TensorFlow, PyTorch</li>
+                        <li>Natural Language Processing</li>
+                        <li>Computer Vision</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3 mb-4">
+                <div class="skill-card futuristic-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-link"></i>
+                    </div>
+                    <h3>Blockchain</h3>
+                    <ul class="skill-list">
+                        <li>Smart Contracts</li>
+                        <li>Ethereum, Solidity</li>
+                        <li>DApp Development</li>
+                        <li>Web3 Integration</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3 mb-4">
+                <div class="skill-card futuristic-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Cybersecurity</h3>
+                    <ul class="skill-list">
+                        <li>Penetration Testing</li>
+                        <li>Cryptography</li>
+                        <li>Network Security</li>
+                        <li>Secure Coding</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section futuristic-section">
+        <h2 class="section-title"><span class="section-number">03</span> PROJECT SHOWCASE</h2>
+        <div class="row">
+            <!-- Project Cards -->
+            <div class="col-md-6 col-lg-4 mb-4">
+                <div class="project-card futuristic-card">
+                    <div class="project-image" style="background-image: url('images/neutralnexus.jpg');"></div>
+                    <div class="project-content">
+                        <h3>Neural Nexus</h3>
+                        <p>An adaptive AI platform that learns user behavior patterns to automate complex workflows.</p>
+                        <div class="tech-tags">
+                            <span>Python</span>
+                            <span>TensorFlow</span>
+                            <span>React</span>
+                        </div>
+                        <button class="futuristic-btn small-btn">View Case Study</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4 mb-4">
+                <div class="project-card futuristic-card">
+                    <div class="project-image" style="background-image: url('images/chainsecure.jpg');"></div>
+                    <div class="project-content">
+                        <h3>ChainSecure</h3>
+                        <p>Decentralized identity verification system built on Ethereum with zero-knowledge proofs.</p>
+                        <div class="tech-tags">
+                            <span>Solidity</span>
+                            <span>Web3.js</span>
+                            <span>IPFS</span>
+                        </div>
+                        <button class="futuristic-btn small-btn">View Demo</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4 mb-4">
+                <div class="project-card futuristic-card">
+                    <div class="project-image" style="background-image: url('images/smartmesh.jpg');"></div>
+                    <div class="project-content">
+                        <h3>SmartMesh</h3>
+                        <p>IoT network solution for smart cities with real-time data processing and edge computing.</p>
+                        <div class="tech-tags">
+                            <span>Rust</span>
+                            <span>MQTT</span>
+                            <span>Kubernetes</span>
+                        </div>
+                        <button class="futuristic-btn small-btn">View Details</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section futuristic-section">
+        <h2 class="section-title"><span class="section-number">04</span> CONNECT WITH ME</h2>
+        <div class="row">
+            <div class="col-lg-6">
+                <div class="contact-card futuristic-card">
+                    <h3 class="card-title">GET IN TOUCH</h3>
+                    <p>Interested in collaborating on futuristic projects or discussing technology trends? Reach out
+                        through any of these channels:</p>
+
+                    <div class="contact-methods">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>macdonaldchigutiro@gmailcom</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone-alt"></i>
+                            <span>+44 7732750370</span>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="#" class="social-icon whatsapp"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" class="social-icon twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon tiktok"><i class="fab fa-tiktok"></i></a>
+                        <a href="#" class="social-icon linkedin"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-icon github"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="contact-form futuristic-card">
+                    <h3 class="card-title">SEND A MESSAGE</h3>
+                    <form>
+                        <div class="form-group futuristic-form-group">
+                            <input type="text" class="form-control futuristic-input" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group futuristic-form-group">
+                            <input type="email" class="form-control futuristic-input" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group futuristic-form-group">
+                            <textarea class="form-control futuristic-input" rows="4" placeholder="Your Message"
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="futuristic-btn primary-btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="futuristic-footer">
+        <div class="row">
+            <div class="col-md-6">
+                <img src="images/footer-zimflag.jpg" alt="footer-zimflag" class="footer-logo">
+                <p class="footer-text">Pioneering the future of technology through innovation and creativity.</p>
+            </div>
+            <div class="col-md-6 text-md-end">
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Careers</a>
+                </div>
+                <p class="copyright">© 2025 Finho Tech. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    </div>
+
+    <!-- Command Prompt Modal -->
+    <div id="cmdModal" class="futuristic-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Finho Tech Terminal</h3>
+                <button id="closeModal" class="close-btn">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="terminal-output">
+                    <p>Finho Tech Interactive Terminal v3.1.4</p>
+                    <p>Type 'help' for available commands</p>
+                    <div id="terminalHistory"></div>
+                </div>
+                <div class="terminal-input">
+                    <span class="prompt">user@finhotech:~$</span>
+                    <input type="text" id="terminalInput" autocomplete="off" spellcheck="false">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
